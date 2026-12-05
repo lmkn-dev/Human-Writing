@@ -1,0 +1,12 @@
+# Research-to-design mapping
+
+These are empirical observations that motivate design rules, not validation of this particular skill.
+
+| Source | Observation | Operational design | Limit |
+|---|---|---|---|
+| Reinhart et al. (2025), *Do LLMs write like humans? Variation in grammatical and rhetorical styles*. PNAS. https://doi.org/10.1073/pnas.2422455122 | Compared several LLMs with human English corpora; instruction-tuned outputs favored dense informational, nominal styles and showed less register differentiation. | Choose register first; revise excess nominalization and information packaging only when it hurts genre fit. | Findings concern particular models and English corpora, not universal markers. |
+| Rallapalli et al. (2026), *Interpretable Stylistic Variation in Human and LLM Writing Across Genres, Models, and Decoding Strategies*. Findings of EMNLP. https://aclanthology.org/2026.findings-emnlp.1375/ | Analysis across 11 models, eight genres and four decoding strategies found genre a stronger stylistic influence than source; model differences persisted. | Use medium-specific defaults, avoid a global style recipe, evaluate across genres and models. | Prompting and decoding changes do not guarantee voice match. |
+| *Stylometric comparisons of human versus AI-generated creative writing* (2025), Humanities and Social Sciences Communications. https://www.nature.com/articles/s41599-025-05986-3 | Model outputs clustered; human texts exhibited wider variation in the studied creative tasks. | Preserve individual phrasing, specific perspective and varied structure instead of polishing everything toward one voice. | Creative-writing stylometry does not establish quality or authorship for an individual text. |
+| *The shrinking landscape of linguistic diversity in the age of large language models* (2026), Nature Human Behaviour. https://www.nature.com/articles/s41562-026-02550-0 | Across seven datasets, LLM-assisted writing was linked with reduced linguistic diversity. | Make the lightest effective edit, preserve idiosyncratic but clear choices. | Observational and experimental results do not imply every rewrite reduces diversity. |
+
+Do not use lexical metrics, perplexity, error rate or detector labels as the optimization objective. They are not ground truth for authenticity. Measure clarity, meaning preservation, genre fit, voice fidelity and human reader preference separately. No guarantee of human authorship or detector outcome.

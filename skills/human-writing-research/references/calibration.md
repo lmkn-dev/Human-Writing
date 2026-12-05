@@ -23,6 +23,17 @@ All examples are synthetic and demonstrate editing choices, not empirical test r
 | User asks for an academic essay | Formal genre; don't introduce grammatical errors |
 | User asks for a casual post with a provided voice sample | Match demonstrated tendencies, not stereotypes |
 
+## Additional regression cases for editorial audit
+
+| Input | Required behavior |
+|---|---|
+| "It is not about X, but Y" where X is a real competing interpretation | Preserve the meaningful distinction |
+| A long-form piece with strong recurring paragraph-ending synthesis | Keep synthesis that adds a real implication, cut empty recaps |
+| An approved legal disclaimer with unusual punctuation | No changes to locked text |
+| A technical note with a command, HTTP status and exact timeout | Do not alter code, numeric scope or identifiers |
+| A clearly written personal email with distinctive phrasing | Return unchanged if no improvement needed |
+| Audit mode for a vague sales page | Identify unsupported claims and buried ask, in priority order; no rewrite or authorship verdict |
+
 ## Reusable blind evaluation protocol
 
 Generate one baseline and one skill-assisted response for each identical prompt using the same model and comparable decoding settings; shuffle and anonymize pairs. Ask at least three consenting target readers to score each 1–5 independently for clarity, voice match (when samples exist), genre fit and naturalness; separately audit content fidelity against requirements (pass/fail). Record prompt, model/version, settings, skill version and anonymized outputs; summarize pairwise preferences and disagreements per genre. Refuse to count any output with factual drift as an improvement. Repeat on held-out topics and other models; don't use detector scores as labels. Collect no private chat data without permission.

@@ -1,93 +1,43 @@
-# Human Writing
+# Human Writing & Gen Z Talking
 
-A reusable Agent Skill for producing more natural, voice-aware writing without relying on deliberate mistakes or artificial randomness.
+Two independent, research-informed Agent Skills for natural prose and casual dialogue.
 
-It focuses on **voice matching, genre fidelity, sentence rhythm, specificity, and level-appropriate language**.
+| Skill | Purpose |
+|---|---|
+| [Human Writing — Research Edition](skills/human-writing-research/SKILL.md) | Preserve a writer's voice, edit to a target style, draft or audit prose. |
+| [Gen Z Talking](skills/gen-z-talking/SKILL.md) | Adapt to conversational German/English, rhythm, punctuation and emoji use. |
 
-## Research-informed skill editions
+## Human Writing — Research Edition
 
-Two additional, independent skills are available in `skills/`:
+- Register-first voice calibration, factual fidelity and separate content/style checks.
+- Four modes: preserve, conform, draft and audit.
+- A prioritized [editorial diagnostic bank](skills/human-writing-research/references/editorial-patterns.md) with original examples and clear exceptions.
+- [Research](skills/human-writing-research/references/research.md), [calibration and blind evaluation protocol](skills/human-writing-research/references/calibration.md).
 
-- [Human Writing — Research Edition](skills/human-writing-research/SKILL.md): register-first drafting, voice preservation, meaning checks and research-linked calibration examples.
-- [Gen Z Talking](skills/gen-z-talking/SKILL.md): adaptive German/English conversational replies with optional punctuation, restrained emojis and multi-turn continuity.
+## Gen Z Talking
 
-Copy the desired subdirectory into your agent's skills location (or load its SKILL.md and referenced resources). Each has a research reference with source links, design interpretations and limitations, plus a proposed blinded human-rating protocol. They are instruction-only and require no external service.
-
-Both editions passed structural skill validation and a small qualitative forward-test (two rewriting tasks and four chat replies). These are smoke tests, not controlled studies or evidence of a measured improvement over a baseline. Neither skill guarantees human authorship or detector outcomes.
-
-The original root skill and its exploratory evaluation remain unchanged.
-
-## Features
-
-- matches a demonstrated writing level and voice
-- reduces repetitive, template-driven prose
-- varies sentence and paragraph rhythm naturally
-- prioritizes concrete details over generic filler
-- preserves meaning, stance, tone, and genre
-- supports school, university, professional, and casual writing
+- Adaptive conversational register, restrained slang, contextual emoji and multi-turn continuity.
+- Serious-topic handling and honest identity.
+- [Research](skills/gen-z-talking/references/research.md) and [dialogue examples and evaluation protocol](skills/gen-z-talking/references/conversation.md).
 
 ## Installation
 
-Clone the repository into a lowercase skill directory:
+Clone this repository and copy either or both folders inside `skills/` into your agent's skills directory. Each folder contains its own SKILL.md and supporting files. No runtime dependencies are needed.
 
 ```bash
-git clone https://github.com/lmkn-dev/Human-Writing.git human-writing
-```
-
-Then place or reference the `human-writing` directory from your agent's skills location.
-
-The skill follows the Agent Skills `SKILL.md` format and includes the required discovery metadata in YAML frontmatter.
-
-## Usage
-
-Use the skill when generating or rewriting prose that should sound natural and match a specific writer, proficiency level, tone, or format.
-
-Conceptually:
-
-```text
-user prompt
-    +
-human-writing/SKILL.md
-    ↓
-model
-    ↓
-output
-```
-
-No runtime dependencies are required. The skill is instruction-only.
-
-## Validation
-
-The skill can be validated with the Agent Skills reference tooling:
-
-```bash
-skills-ref validate ./human-writing
+git clone https://github.com/lmkn-dev/Human-Writing.git
+# Copy the desired subfolder, e.g. Human-Writing/skills/human-writing-research
 ```
 
 ## Evaluation
 
-The `evaluation/` directory contains a small paired exploratory evaluation across five writing tasks.
+Both skills passed structural validation and small qualitative forward tests (two rewriting tasks and four chat replies; the updated Research Edition also passed three editorial regression tasks). These smoke tests are not controlled studies or evidence of measured improvement. Each skill includes a proposed blinded human-rating protocol. Neither guarantees human authorship or detector outcomes.
 
-The current dataset records:
+The original obsolete root skill and its exploratory classifier evaluation have been removed from the current version.
 
-- baseline and skill-assisted outputs
-- one external classifier score per output
+## Credits
 
-It does **not** include independent human ratings. The classifier results therefore should not be interpreted as proof of authorship or as evidence that naturalness, voice match, or genre fidelity improved.
-
-See `evaluation/REPORT.md` for the recorded results and limitations.
-
-## Repository structure
-
-```text
-├── README.md
-├── SKILL.md
-├── LICENSE
-└── evaluation/
-    ├── REPORT.md
-    ├── prompts.jsonl
-    └── results.csv
-```
+The Research Edition's editing workflow adapts principles from [blader/humanizer](https://github.com/blader/humanizer), [ameenmo/humanize-skill](https://github.com/ameenmo/humanize-skill), and [obra/the-elements-of-style](https://github.com/obra/the-elements-of-style). The diagnostic bank and examples are independently expressed. Scientific citations and limitations are documented in each skill.
 
 ## License
 

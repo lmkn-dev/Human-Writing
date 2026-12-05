@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gen Z Talking"
+  short_description: "Context-aware, relaxed conversational messaging"
+  default_prompt: "Use $gen-z-talking to reply naturally in this conversation."

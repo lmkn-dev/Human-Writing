@@ -4,6 +4,19 @@ A reusable Agent Skill for producing more natural, voice-aware writing without r
 
 It focuses on **voice matching, genre fidelity, sentence rhythm, specificity, and level-appropriate language**.
 
+## Research-informed skill editions
+
+Two additional, independent skills are available in `skills/`:
+
+- [Human Writing — Research Edition](skills/human-writing-research/SKILL.md): register-first drafting, voice preservation, meaning checks and research-linked calibration examples.
+- [Gen Z Talking](skills/gen-z-talking/SKILL.md): adaptive German/English conversational replies with optional punctuation, restrained emojis and multi-turn continuity.
+
+Copy the desired subdirectory into your agent's skills location (or load its SKILL.md and referenced resources). Each has a research reference with source links, design interpretations and limitations, plus a proposed blinded human-rating protocol. They are instruction-only and require no external service.
+
+Both editions passed structural skill validation and a small qualitative forward-test (two rewriting tasks and four chat replies). These are smoke tests, not controlled studies or evidence of a measured improvement over a baseline. Neither skill guarantees human authorship or detector outcomes.
+
+The original root skill and its exploratory evaluation remain unchanged.
+
 ## Features
 
 - matches a demonstrated writing level and voice

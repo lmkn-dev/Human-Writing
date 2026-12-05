@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Writing"
+  short_description: "Research-informed, voice-aware natural writing"
+  default_prompt: "Use $human-writing-research to improve this text while preserving my voice."
